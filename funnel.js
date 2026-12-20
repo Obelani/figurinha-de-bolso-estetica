@@ -6,8 +6,8 @@
    Os CTAs ao longo da página (data-scroll) só rolam até a seção de ofertas.
    ===================================================== */
 var CHECKOUT = {
-  SIMPLES: "#plano-simples",    // Plano Simples R$ 10,00
-  COMPLETO: "#plano-completo"   // Plano Completo R$ 27,90
+  SIMPLES: "https://app.mivvo.com.br/checkout/01a291ca-c55a-77eb-91f9-24f269032b7d",    // Plano Simples R$ 10,00
+  COMPLETO: "https://app.mivvo.com.br/checkout/01a291cb-61ed-7947-8272-73166a94086d"   // Plano Completo R$ 27,90
 };
 
 /* E-mail de suporte do rodapé — troque só esta constante. */
