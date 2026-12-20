@@ -180,3 +180,50 @@ h1{font-size:34px;line-height:1.12;font-weight:800;letter-spacing:-.02em;margin-
   .bonus{grid-template-columns:repeat(4,1fr)}
   .dark h2{font-size:40px}
 }
+
+/* ===== Oferta única R$ 37,90 ===== */
+.plans{grid-template-columns:1fr;max-width:460px;margin:0 auto;justify-items:center}
+.plan-single{width:100%;max-width:460px;padding:40px 24px 30px;border:2px solid #fb7185;box-shadow:0 25px 60px rgba(225,29,72,.28)}
+.plan-single h3{font-size:18px}
+.plan-single .price{font-size:60px;color:#fff}
+.plan-single .checks{max-width:340px}
+
+/* selo PAGAMENTO ÚNICO · SEM MENSALIDADES · ACESSO VITALÍCIO */
+.pay-badge{
+  display:inline-block;margin:6px auto 24px;padding:12px 20px;border-radius:14px;
+  background:linear-gradient(90deg,#facc15,#fde047);color:#1a1226;
+  font-size:14px;font-weight:800;line-height:1.45;letter-spacing:.06em;text-transform:uppercase;
+  box-shadow:0 8px 22px rgba(250,204,21,.35)
+}
+.plan-single .btn{font-size:17px;padding:19px 24px}
+.plan-micro{margin-top:12px;font-size:13px;color:#cbd5e1;font-weight:500}
+
+/* destaque de "pagamento único" no topo/micros */
+.topbar strong,.micro strong{font-weight:700}
+.topbar strong{color:#fde047}
+
+/* faixa Como chega o seu acesso */
+.access-steps{display:grid;gap:12px;margin:0 0 18px}
+.access-steps li{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px;font-size:15px;color:#334155}
+.access-note{text-align:center;font-size:14px;color:var(--muted)}
+.access-note a{color:var(--rose);font-weight:600}
+
+@media (min-width:768px){
+  .plans{grid-template-columns:1fr}
+  .access-steps{grid-template-columns:repeat(3,1fr)}
+}
+
+/* ===== Páginas legais (termos.html / privacidade.html) ===== */
+.legal-top{background:var(--dark);color:#fff;padding:18px 0}
+.legal-top .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.legal-top a{color:#f9a8d4;text-decoration:none;font-size:14px;font-weight:600}
+.legal-brand{font-weight:700;font-size:15px}
+.legal{padding:48px 0 64px}
+.legal h1{font-size:30px;color:var(--ink);margin-bottom:6px}
+.legal .updated{font-size:13px;color:var(--muted);margin-bottom:28px}
+.legal h2{font-size:19px;margin:28px 0 8px}
+.legal p,.legal li{font-size:15.5px;color:#334155;margin-bottom:10px}
+.legal ul{padding-left:20px;list-style:disc;margin-bottom:10px}
+.legal a{color:var(--rose)}
+.legal-foot{background:var(--dark);color:#94a3b8;text-align:center;font-size:13px;padding:24px 20px}
+.legal-foot a{color:#cbd5e1}

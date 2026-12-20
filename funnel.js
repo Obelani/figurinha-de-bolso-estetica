@@ -1,17 +1,17 @@
 /* =====================================================
-   LINKS DE CHECKOUT — TROQUE SÓ AQUI (vale para toda a página)
-   Enquanto os checkouts da plataforma de pagamento não chegam,
-   os cartões apontam para as âncoras dos planos.
-   Quando chegarem, troque pelos links https://... de cada plano.
-   Os CTAs ao longo da página (data-scroll) só rolam até a seção de ofertas.
+   LINK DE CHECKOUT ÚNICO — R$ 37,90 (oferta única)
+   ⚠️ AGUARDANDO o novo checkout da Mivvo de R$ 37,90.
+   NÃO usar aqui os checkouts antigos:
+     - 01a291ca-c55a-77eb-91f9-24f269032b7d = R$ 10,00
+     - 01a291cb-61ed-7947-8272-73166a94086d = R$ 27,90
+   Enquanto o link novo não chegar, fica "#oferta" (o botão não leva a lugar errado).
    ===================================================== */
 var CHECKOUT = {
-  SIMPLES: "https://app.mivvo.com.br/checkout/01a291ca-c55a-77eb-91f9-24f269032b7d",    // Plano Simples R$ 10,00
-  COMPLETO: "https://app.mivvo.com.br/checkout/01a291cb-61ed-7947-8272-73166a94086d"   // Plano Completo R$ 27,90
+  UNICO: "#oferta"   // trocar pelo link https://app.mivvo.com.br/checkout/... de R$ 37,90
 };
 
 /* E-mail de suporte do rodapé — troque só esta constante. */
-var SUPORTE_EMAIL = "SUPORTE_EMAIL";
+var SUPORTE_EMAIL = "SUPORTE_EMAIL";   // ⚠️ trocar pelo e-mail REAL de suporte antes de subir tráfego
 
 (function () {
   var UTM_KEYS = [
@@ -24,8 +24,7 @@ var SUPORTE_EMAIL = "SUPORTE_EMAIL";
     "sck"
   ];
   var CHECKOUT_EVENTS = {
-    SIMPLES: { value: 10.00, content_name: "Plano Simples" },
-    COMPLETO: { value: 27.90, content_name: "Plano Completo" }
+    UNICO: { value: 37.90, content_name: "Figurinha de Bolso - Estética" }
   };
 
   function isHttpUrl(url) {
