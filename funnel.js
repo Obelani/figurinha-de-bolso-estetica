@@ -7,7 +7,7 @@
    Enquanto o link novo não chegar, fica "#oferta" (o botão não leva a lugar errado).
    ===================================================== */
 var CHECKOUT = {
-  UNICO: "#oferta"   // trocar pelo link https://app.mivvo.com.br/checkout/... de R$ 37,90
+  UNICO: "https://app.mivvo.com.br/checkout/01a29191-bdf3-761e-97ed-d69076f33084"
 };
 
 /* E-mail de suporte do rodapé — troque só esta constante. */
