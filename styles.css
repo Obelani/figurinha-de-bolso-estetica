@@ -240,7 +240,7 @@ h1{font-size:31px}
 .duo figcaption{margin-top:12px;font-size:12px;font-weight:800;letter-spacing:.08em;color:#86efac}
 .duo .old figcaption{color:#fda4af}
 .old-x{position:absolute;top:45%;left:42%;transform:translate(-50%,-50%);font-size:110px;line-height:1;font-weight:800;color:#ef4444;text-shadow:0 6px 24px rgba(0,0,0,.6)}
-.phone video{display:block;width:100%;border-radius:27px;aspect-ratio:384/832;object-fit:cover}
+.phone video{display:block;width:100%;border-radius:27px;aspect-ratio:720/1396;object-fit:cover}
 .pain .ico{position:relative}
 .ico b{position:absolute;right:-6px;top:-6px;width:19px;height:19px;border-radius:50%;background:#ef4444;color:#fff;font-size:11px;display:flex;align-items:center;justify-content:center}
 .fix{display:flex;gap:16px;align-items:center;max-width:620px;margin:22px auto 0;padding:18px;border-radius:18px;background:#ecfdf5;border:2px solid #34d399}
