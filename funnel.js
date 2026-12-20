@@ -10,9 +10,6 @@ var CHECKOUT = {
   UNICO: "https://app.mivvo.com.br/checkout/01a29191-bdf3-761e-97ed-d69076f33084"
 };
 
-/* E-mail de suporte do rodapé — troque só esta constante. */
-var SUPORTE_EMAIL = "SUPORTE_EMAIL";   // ⚠️ trocar pelo e-mail REAL de suporte antes de subir tráfego
-
 (function () {
   var UTM_KEYS = [
     "utm_source",
@@ -78,12 +75,5 @@ var SUPORTE_EMAIL = "SUPORTE_EMAIL";   // ⚠️ trocar pelo e-mail REAL de supo
     a.addEventListener("click", function (e) {
       scrollToHash(a.getAttribute("href"), e);
     });
-  });
-
-  document.querySelectorAll("[data-suporte-email]").forEach(function (el) {
-    el.textContent = SUPORTE_EMAIL;
-    if (el.tagName === "A" && SUPORTE_EMAIL.indexOf("@") > -1) {
-      el.setAttribute("href", "mailto:" + SUPORTE_EMAIL);
-    }
   });
 })();

@@ -227,3 +227,51 @@ h1{font-size:34px;line-height:1.12;font-weight:800;letter-spacing:-.02em;margin-
 .legal a{color:var(--rose)}
 .legal-foot{background:var(--dark);color:#94a3b8;text-align:center;font-size:13px;padding:24px 20px}
 .legal-foot a{color:#cbd5e1}
+
+/* ===== Ajustes: logo, header com dois celulares, dor, vídeo, oferta ===== */
+.logo{width:230px;height:auto;margin-bottom:18px}
+h1{font-size:31px}
+.duo{position:relative;display:flex;justify-content:center;align-items:flex-end;padding-bottom:36px}
+.duo figure{position:relative;text-align:center}
+.duo .phone{width:100%}
+.duo .old{width:40%;max-width:190px;margin-right:-22px;transform:rotate(-7deg);margin-bottom:6px}
+.duo .old img{filter:grayscale(1) brightness(.5)}
+.duo .new{width:56%;max-width:260px;z-index:2}
+.duo figcaption{margin-top:12px;font-size:12px;font-weight:800;letter-spacing:.08em;color:#86efac}
+.duo .old figcaption{color:#fda4af}
+.old-x{position:absolute;top:45%;left:42%;transform:translate(-50%,-50%);font-size:110px;line-height:1;font-weight:800;color:#ef4444;text-shadow:0 6px 24px rgba(0,0,0,.6)}
+.phone video{display:block;width:100%;border-radius:27px;aspect-ratio:384/832;object-fit:cover}
+.pain .ico{position:relative}
+.ico b{position:absolute;right:-6px;top:-6px;width:19px;height:19px;border-radius:50%;background:#ef4444;color:#fff;font-size:11px;display:flex;align-items:center;justify-content:center}
+.fix{display:flex;gap:16px;align-items:center;max-width:620px;margin:22px auto 0;padding:18px;border-radius:18px;background:#ecfdf5;border:2px solid #34d399}
+.fix .ico{background:#fff}.fix .ico svg{stroke:#059669}
+.fix h3{font-size:17px}.fix p{font-size:14px;color:var(--muted)}
+.embed{width:min(100%,340px);margin:0 auto;border-radius:24px;overflow:hidden;background:#FFF4E4;box-shadow:0 25px 50px rgba(15,23,42,.25)}
+.embed video{display:block;width:100%;aspect-ratio:9/16}
+mark{background:#ffe4e6;color:#be123c;font-weight:700;padding:0 5px;border-radius:5px}
+.steps-title{margin-top:30px;font-size:19px;text-align:center}
+.head h2.long{font-size:23px;max-width:760px;margin:0 auto}
+.plan-logo{margin:0 auto 24px}
+.plan-single .from{margin-top:4px}
+.versus{margin-top:22px}
+.versus-title{font-size:15px;font-weight:700;margin-bottom:12px}
+.versus-grid{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:stretch}
+.versus-grid>div{display:flex;flex-direction:column;gap:4px;padding:14px 8px;border-radius:14px;background:rgba(255,255,255,.06)}
+.versus-grid>b{align-self:center;color:#c084fc}
+.versus-grid span{font-size:10.5px;font-weight:700;color:#94a3b8;letter-spacing:.05em}
+.versus-grid strong{font-size:20px;line-height:1.2}
+.versus-grid small{font-size:11.5px;color:#94a3b8}
+.versus-grid .win strong{color:#34d399}
+.access-steps li{text-align:center;display:flex;flex-direction:column;align-items:center;gap:6px}
+.access-steps span{font-size:14px;color:var(--muted)}
+.seal7{margin:0 auto 14px}
+.faq a{color:var(--rose);font-weight:600}
+.btn-wa{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;background:#25d366;color:#06281b!important;font-weight:700;font-size:15px;text-decoration:none}
+.btn-wa svg{width:20px;height:20px}
+@media (min-width:960px){
+  h1{font-size:44px}
+  .hero-text .logo{width:270px}
+  .duo{justify-content:flex-end}
+  .duo .phone{width:100%}
+  .head h2.long{font-size:28px}
+}
